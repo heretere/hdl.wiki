@@ -47,4 +47,4 @@ dependencies {
 }
 ```
 
-Else you can find the jar dependencies [here](https://jitpack.io/) if you don't use a build automation tool like gradle or maven.
+Else you can find the jar dependencies [here](https://jitpack.io/#heretere/hdl) if you don't use a build automation tool like gradle or maven.
