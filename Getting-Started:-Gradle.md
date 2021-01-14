@@ -1,4 +1,4 @@
-HDL is currently hosted on [JitPack](https://jitpack.io/#heretere/hdl) so you need to add this as a repository to your Gradle file.
+HDL is currently hosted on [JitPack](https://jitpack.io/#heretere/hdl) so you need to add this as a repository to your Gradle build file.
 
 ```groovy
 repositories {
@@ -7,7 +7,7 @@ repositories {
 }
 ```
 
-After adding the repository you declare then declare the dependency.
+After adding the repository you then declare the dependency.
 
 ```groovy
 dependencies {
@@ -18,4 +18,4 @@ dependencies {
 
 HDL is split up into multiple modules. In this case, we are using HDL in a spigot plugin, so we use the spigot module.
 
-To see how to use HDL in a project go to [ADD PAGE]().
+To see how to use HDL in a java file go to [ADD PAGE]().
