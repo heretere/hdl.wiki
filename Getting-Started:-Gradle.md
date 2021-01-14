@@ -2,12 +2,12 @@
 
 ---
 
-HDL is currently hosted on [JitPack](https://jitpack.io/#heretere/hdl) so you need to add this as a repository to your Gradle build file.
+HDL is currently hosted on Maven Central.
 
 ```groovy
 repositories {
     //...
-    maven { url 'https://jitpack.io' }
+    mavenCentral()
 }
 ```
 
