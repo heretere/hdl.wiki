@@ -2,19 +2,7 @@
 
 ---
 
-HDL is currently hosted on [JitPack](https://jitpack.io/#heretere/hdl) so you need to add this as a repository to your Maven POM file.
-
-```xml
-<repositories>
-    <!-- ... -->
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
-    </repository>
-</repositories>
-```
-
-After adding the repository you declare then declare the dependency.
+HDL is currently hosted on Maven Central.
 
 ---
 
