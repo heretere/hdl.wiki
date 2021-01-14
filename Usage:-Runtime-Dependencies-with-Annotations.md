@@ -12,8 +12,10 @@ In this tutorial I'll show you how it looks to declare a runtime dependency usin
 as a runtime dependency to this project.
 
 ```java
-//We declare the dependency in groupid:artifactid:version style like a single line Gradle dependency.
+//Adding this is optional, maven central is included by default.
+//Decided to add it for the tutorial so you can see what it looks like to declare a repository.
 @MavenRepository("https://repo1.maven.org/maven2/")
+//We declare the dependency in groupid:artifactid:version style like a single line Gradle dependency.
 @MavenDependency("org|apache|commons:commons-lang3:3.11")
 public class ExamplePlugin extends DependencyPlugin {
     @Override public void load() {
