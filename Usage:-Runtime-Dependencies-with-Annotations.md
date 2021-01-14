@@ -52,7 +52,7 @@ We declare it as a `compileOnly` dependency instead of `compile`, because HDL wi
 This is only half of what we need to do though. In order to ensure compatibility with other projects we also need to define some relocations.
 Relocations ensure that are imported Apache Commons Lang3 dependency doesn't get overwritten or overwrote by another version of Apache Commons Lang3 on the class path.
 
-```
+---
 
 To see how to properly declare runtime relocations go [ADD PAGE]().
 
