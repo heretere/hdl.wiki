@@ -5,3 +5,4 @@
   * [Usage](https://github.com/heretere/hdl/wiki/Usage)
     * [Runtime dependencies with Annotations](https://github.com/heretere/hdl/wiki/Usage:-Runtime-Dependencies-with-Annotations)
     * [Runtime package relocations with Annotations](https://github.com/heretere/hdl/wiki/Usage:-Runtime-Relocations-with-Annotations)
+    * [Runtime dependencies with Builder](https://github.com/heretere/hdl/wiki/Runtime-dependencies-with-Builder)
